@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+	
+	
+<head>
+	<title>CASAS PEDRO</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="color-scheme" content="light dark">
+	<!--[if mso]><xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch><o:AllowPNG/></o:OfficeDocumentSettings></xml><![endif]-->
+	<!--[if !mso]><!-->
+	<link rel="stylesheet" href="https://use.typekit.net/cii8jna.css">
+	<link rrel="stylesheet" href="https://use.typekit.net/gyj8zkz.css">
+	<!--<![endif]-->
+<style type="text/css">
+		* {
+			box-sizing: border-box;
+		}
+
+		body {
+			margin: 0;
+			padding: 0;
+		}
+
+	   @media (prefers-color-scheme: dark) {
+      body {
+        background-color: #FFFFFF;
+        color: #612c39;
+		  
+		@media only screen and (max-width: 600px) {
+
+			.fullMobileWidth,
+			.image_block img.big,
+			.row-content {
+				width: 100% !important;
+			}
+
+			.mobile_hide {
+				display: none !important;
+				min-height: 0;
+				max-height: 0;
+				max-width: 0;
+				overflow: hidden !important;
+				font-size: 0px;
+			}
+
+			.stack .column {
+				width: 100%;
+				display: block;
+			}
+
+			.desktop_hide,
+			.desktop_hide table {
+				display: none !important;
+				display: table !important;
+				max-height: none !important;
+				mso-hide: all;
+				max-height: 0px;
+				overflow: hidden !important;
+			}
+		}
+
+		a[x-apple-data-detectors] {
+			color: inherit !important;
+			text-decoration: inherit !important;
+		}
+
+		#MessageViewBody a {
+			color: inherit;
+			text-decoration: none;
+		}
+
+		p {
+			line-height: inherit
+		}
+	</style>
+
+<meta name="robots" content="noindex">
+<style>
+  /* ajustes para a versão página (celular) */
+  table { width: 100% !important; max-width: 600px !important; min-width: 0 !important; table-layout: fixed; margin-left: auto; margin-right: auto; }
+  td[width], td[style*="width"] { width: auto !important; }
+  img { max-width: 100% !important; height: auto !important; }
+  .cp-player { background:#f6e2c8; border-radius:16px; padding:20px 22px; font-family:'source-sans-3-variable', source-sans-pro, Arial, sans-serif; color:#612c39; }
+  .cp-titulo { font:700 24px/1.2 'rafaella', Georgia, serif; }
+  .cp-sub { font-size:15px; padding:4px 0 14px; }
+  .cp-barra { width:100%; accent-color:#612c39; cursor:pointer; margin:4px 0; }
+  .cp-tempos { display:flex; justify-content:space-between; font-size:13px; opacity:.8; }
+  .cp-controles { display:flex; justify-content:center; align-items:center; gap:22px; margin:12px 0 16px; }
+  .cp-btn { border:0; background:none; color:#612c39; font-size:15px; font-weight:bold; cursor:pointer; padding:8px; }
+  .cp-play { width:64px; height:64px; border:0; border-radius:50%; background:#612c39; color:#fff; font-size:24px; cursor:pointer; }
+  .cp-vels { display:flex; justify-content:center; gap:8px; flex-wrap:wrap; }
+  .cp-vel { border:1px solid #612c39; background:transparent; color:#612c39; border-radius:20px; padding:6px 14px; font-size:13px; cursor:pointer; }
+  .cp-vel.ativa { background:#612c39; color:#fff; }
+</style>
+</head>
+
+<body
+	style="box-sizing:border-box; margin:0; padding:0; width:100%; -webkit-font-smoothing:antialiased; word-break:break-word; background-color: #FFFFFF;"> </body>
+
+	<!-- Blank Space -->
+	<div style="display: none; font-size: 0; line-height: 0; margin: 0 auto; text-align: center;">
+		
+	</div>
+
+	<!-- Logo + Menu (opcional) -->
+
+	<table width="600" bgcolor="#FFFFFF" border="0" align="center" cellpadding="0" cellspacing="0"
+		style="background-color: #FFFFFF; padding: 20px;  min-width: 600px;">
+		<tr align="center">
+			<td style="width: 200px;">
+				<a href="https://www.casaspedro.com.br/" target="_blank">
+					<img src="https://beefree-sellbie.s3.amazonaws.com/templates/images/Sellbie-384/Header_v2/CasasPedro_logo.png" width="220"
+						alt="Casas Pedro" style="border: 0; display: inline-block;">
+				</a>
+			</td>
+		
+		</tr>
+	</table>
+
+	<!-- ===== PLAYER COMPLETO ===== -->
+	<table width="600" align="center" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;max-width:600px;background:#FFFFFF;">
+	<tr><td style="padding:0 20px 24px;">
+	<div class="cp-player">
+		<div class="cp-titulo">&#127911; Ouça esta carta</div>
+		<div class="cp-sub">Na voz de Felipe Mussalem, o neto do Pedro</div>
+		<audio id="cpAudio" preload="metadata" src="carta-felipe-2026.mp3"></audio>
+		<input id="cpBarra" class="cp-barra" type="range" min="0" max="100" value="0" step="0.1" aria-label="Posição do áudio">
+		<div class="cp-tempos"><span id="cpAtual">0:00</span><span id="cpTotal">7:08</span></div>
+		<div class="cp-controles">
+			<button class="cp-btn" id="cpVoltar" aria-label="Voltar 15 segundos">&#8634; 15s</button>
+			<button class="cp-play" id="cpPlay" aria-label="Tocar">&#9654;</button>
+			<button class="cp-btn" id="cpAvancar" aria-label="Avançar 15 segundos">15s &#8635;</button>
+		</div>
+		<div class="cp-vels">
+			<button class="cp-vel ativa" data-vel="1">1x</button>
+			<button class="cp-vel" data-vel="1.25">1.25x</button>
+			<button class="cp-vel" data-vel="1.5">1.5x</button>
+			<button class="cp-vel" data-vel="2">2x</button>
+		</div>
+	</div>
+	</td></tr>
+	</table>
+
+
+<title>Carta Aberta aos Clientes – Natal 2026</title>
+<style>
+{margin:0;padding:0;background:#fffffff;} img{border:0;display:block;} a{color:#0081C3;}
+@media (max-width:600px){ .stack{display:block!important;width:100%!important;box-sizing:border-box;} .px{padding-left:20px!important;padding-right:20px!important;} .h1{font-size:34px!important;} .qr{display:none!important;} }
+</style></head>
+	<style>
+  @import url("https://use.typekit.net/gyj8zkz.css");
+</style>
+	
+
+<table width="100%" cellpadding="0" cellspacing="0" role="presentation" style="background:#FFFFFF;"><tr><td align="center" style="padding:0px 10px;">
+	
+<table width="600" background="https://beefree-sellbie.s3.amazonaws.com/templates/images/Sellbie-384/261212_CasasPedro_T5_Carta/261212_CasasPedro_T5_Carta_Fundo.jpg" cellpadding="0" align="center" cellspacing="0" role="presentation" style="background-image: image(https://beefree-sellbie.s3.amazonaws.com/templates/images/Sellbie-384/261212_CasasPedro_T5_Carta/261212_CasasPedro_T5_Carta_Fundo.jpg); width:100%;max-width:600px;"> 
+	
+	<!-- INTRO --> 
+<tr><td class="px" style="padding:20px 36px 8px;">
+ <div style="font:700 34px/1.2 'rafaella', sans-serif;color:#612c39; padding-top: 140px">Carta Aberta aos Clientes – Natal 2026</div>
+ <div style="font:17px/1.2 'source-sans-3-variable', sans-serif;color:#612c39;padding-top:10px; text-align: justify; letter-spacing: 0.1px;word-spacing: 1px;">Desde que começamos a escrever esta nossa carta anual, assumimos o compromisso de que ela não seria uma carta empresarial. Só faria sentido se fosse muito verdadeira, muito transparente. Não poderíamos esconder nossos erros, nossas dificuldades ou nossas crises. Também não teríamos assuntos proibidos!<br><br>
+E este ano, com certeza, está nos testando…<br><br>
+Como não falar de tantas dificuldades externas e internas? Como escrever sobre 2026 sem dar o devido protagonismo ao fato de ter sido um dos nossos anos mais desafiadores desde a pandemia?<br><br>
+Antes de mais nada, a Casas Pedro é uma empresa sólida, com baixíssimo endividamento e que sempre pensa no longo prazo. Tivemos um ano diferente daquele que estávamos planejando, com queda de resultado, sim, com mudanças e desafios, sim, mas nada que nos tire o foco, a confiança e a vontade de construir algo realmente especial que faça a diferença.<br><br>
+</div>
+
+</td></tr>
+	
+	<tr><td class="px" style="padding:20px 36px 8px;">
+ <div style="font:700 34px/1.2 'rafaella', sans-serif;color:#612c39; padding-top: 20px">O nosso Brasilzinho</div>
+ <div style="font:17px/1.2 'source-sans-3-variable', sans-serif;color:#612c39;padding-top:10px; text-align: justify; letter-spacing: 0.1px;word-spacing: 1px;">Somos cerca de 2 mil pessoas distribuídas por todo o estado do Rio de Janeiro e já presentes também no Espírito Santo. Certamente, somos uma amostra bastante representativa da vida como ela é.<br><br>
+Temos pessoas de diferentes origens, religiões, classes sociais, pensamentos políticos e, obviamente, torcedores dos mais diversos times de futebol.<br><br>
+E temos uma missão em comum: atender muito bem para fazer amigos e, através do nosso trabalho, fazer esse nosso Brasilzinho de 2 mil pessoas melhorar.<br><br>
+Foi muito triste assistir, ao longo deste ano, a tantas brigas de família, postagens agressivas, amizades estremecidas e conversas que, em vez de nos aproximarem, acabaram nos afastando.<br><br>
+Aqui dentro, respeitamos as convicções de cada um, mas não permitimos que nossas diferenças sejam maiores que aquilo que nos une.<br><br>
+Temos muito a fazer pelo nosso pequeno Brasil que chamamos de BDC (Brasil que dá certo). E temos a oportunidade de fazer isso todos os dias!<br><br>
+Nosso propósito é transformar o encantamento dos nossos clientes no crescimento da nossa gente. E, muitas vezes, isso significa ajudar a preencher lacunas deixadas pelo Estado, pela escola e pelas circunstâncias da vida.<br><br>
+Temos que ser uma Empresa Escola. Um lugar onde valha a pena ser honesto, virtuoso, trabalhador. Temos que criar uma atmosfera real de aprendizado e de evolução.<br><br>
+Queremos que nossas pessoas dediquem à construção de suas carreiras, à sua educação e ao futuro de suas famílias, pelo menos, a mesma energia e paixão que tantas vezes dedicam à política ou ao futebol.<br><br>
+Porque é também através do nosso trabalho, das nossas escolhas e do nosso desenvolvimento que conseguimos transformar, de maneira muito concreta, a nossa vida e a vida das pessoas que amamos.<br><br>
+Em 2026, foram 193 pessoas promovidas, 970 pessoas contratadas, treinamentos diários e muitas conversas de desenvolvimento entre nossos líderes e seus times. Estes números são uma pequena amostra que ajuda a traduzir um pouco do nosso propósito.</div>
+		
+<a> <img src="https://beefree-sellbie.s3.amazonaws.com/templates/images/Sellbie-384/261212_CasasPedro_T5_Carta/IMG-1.png" width="520px" alt="Comunidade Nutris da Casa" align-itens="center"  style="justify-content: center; vertical-align: top; padding-left: 10px; padding-bottom: 0px;"></a>
+		</td></tr>
+		<tr><td class="px" style="padding:20px 36px 8px;">
+ <div style="font:700 34px/1.2 'rafaella', sans-serif;color:#612c39; padding-top: 20px">E a escala 5x2?</div>
+ <div style="font:17px/1.2 'source-sans-3-variable', sans-serif;color:#612c39;padding-top:10px; text-align: justify; letter-spacing: 0.1px; word-spacing: 1px;">Outro assunto muito discutido neste ano foi a jornada de trabalho.<br><br>
+Desde o início, recebemos muito bem a ideia da escala 5x2. Entendemos que a grande maioria da nossa gente gostaria de ter mais tempo para estar com a família, descansar, estudar ou simplesmente fazer aquilo de que gosta.<br><br>
+E não faria sentido pensarmos de forma diferente.<br><br>
+Está muito longe daquilo que acreditamos: imaginar um time feliz e um líder infeliz com essa felicidade. Assim como não faria sentido termos um representante da nossa empresa defendendo interesses contrários aos da nossa própria gente.<br><br>
+Não estou querendo dizer aqui que não pensamos em resultado financeiro, não é isso! Estou afirmando, com bastante convicção, que aquilo que é bom para a nossa gente, quando bem conduzido, também pode trazer bons resultados financeiros. E o que gera resultado financeiro e não é bom pra nós, não avança e, se avançasse, seria um risco ao negócio, não faz sentido.<br><br>
+As pessoas vêm primeiro porque queremos ser a empresa mais humana possível e porque acreditamos que assim temos um ambiente melhor com funcionários donos capazes de construir esta empresa centenária e torná-la cada vez mais forte.<br><br>
+Esperamos, na nossa próxima carta, compartilhar com vocês os resultados dessa nova realidade com menos faltas, menor rotatividade, mais produtividade, times mais fortes e felizes!</div>
+
+
+</td></tr>
+	
+		<tr><td class="px" style="padding:20px 36px 8px;">
+ <div style="font:700 34px/1.2 'rafaella', sans-serif;color:#612c39; padding-top: 20px">Mas também temos o que comemorar!!!!</div>
+ <div style="font:17px/1.2 'source-sans-3-variable', sans-serif;color:#612c39;padding-top:10px; text-align: justify; letter-spacing: 0.1px;word-spacing: 1px;">Inauguramos seis novas lojas em 2026: ParkShopping Campo Grande, Araruama, Saquarema, Maricá, Búzios e Nova Friburgo.
+</div>
+		
+<a> <img src="https://beefree-sellbie.s3.amazonaws.com/templates/images/Sellbie-384/261212_CasasPedro_T5_Carta/LOJAS.png" width="520px" alt="Comunidade Nutris da Casa" align-itens="center"  style="justify-content: center; vertical-align: top; padding-left: 0px; padding-bottom: 0px;"></a>
+		  <div style="font:17px/1.2 'source-sans-3-variable', sans-serif;color:#612c39;padding-top:10px; text-align: justify; letter-spacing: 0.1px;word-spacing: 1px;">Ampliamos também quatro de nossas lojas: Niterói 2 (Rua Coronel Gomes Machado, 89), Carioca Shopping, Laranjeiras e Américas Shopping.<br><br>
+Expandimos nossa importação de diversos países, como Noruega, China, Índia, Turquia, Espanha, Argentina, Chile, entre outros, sempre em busca do melhor sortimento e qualidade para você! <br><br>
+Nossa indústria produziu toneladas de temperos usando nossa formulação própria, misturando mais de 500 insumos para preparar os melhores temperos do mercado com diferencial de qualidade e sabor imbatível, já esperado por nossos clientes para dar aquele “tchan” nas suas receitas.<br><br>
+Nosso atacado cresceu! Conquistamos 31 novos clientes no Espírito Santo e, através do nosso televendas, 107 novos clientes no interior do Rio de Janeiro.<br><br>
+Imaginem o que meu avô pensaria se pudesse ver aquela pequena mercearia do SAARA chegando a 75 lojas, chegando à Região dos Lagos e atendendo mercados em outro estado…<br><br>
+Nossos canais digitais também cresceram e agora entregamos para o Brasil todo por grandes marketplaces como Mercado Livre, Amazon e Shopee, embora ainda tenhamos um enorme potencial a explorar.<br><br>
+E, por fim, mas não menos importante, tiramos do papel nossa Comunidade Nutris da Casa, onde mais de 4 mil nutricionistas, que já representa cerca de 20% dos nutris do estado do Rio de Janeiro, participaram ao longo do ano de eventos presenciais, visitas ao nosso Centro de Distribuição, webinários com conteúdo técnico e encontros para troca de experiências.<br><br>
+São conquistas que nos deixam muito felizes, especialmente em um ano tão desafiador.</div>
+	
+</td></tr>
+	
+	<tr><td class="px" style="padding:20px 36px 8px;">
+ <div style="font:700 34px/1.2 'rafaella', sans-serif;color:#612c39; padding-top: 20px">E o que esperamos de 2027?</div>
+ <div style="font:17px/1.2 'source-sans-3-variable', sans-serif;color:#612c39;padding-top:10px; text-align: justify;  letter-spacing: 0.1px;word-spacing: 1px;">Estamos olhando para 2027 com bastante cautela em relação à economia brasileira, mas com muito entusiasmo em relação ao que podemos fazer aqui dentro de casa.<br><br>
+Depois de tantos anos abrindo lojas, decidimos que 2027 será um ano diferente. Não temos planos de inaugurar novas unidades e teremos menos lançamentos de produtos de marca própria.<br><br>
+Queremos dedicar nossa energia às lojas que já temos, à nossa gente e, principalmente, a você.<br><br>
+Nem sempre crescer significa ficar maior. Muitas vezes, crescer significa ficar melhor.<br><br>
+Queremos entender melhor as particularidades de cada bairro onde estamos presentes. Afinal, por que todas as nossas lojas deveriam ter exatamente os mesmos produtos, preços e promoções se nossos clientes têm necessidades diferentes?<br><br>
+Queremos conhecer melhor você, oferecer promoções que façam mais sentido para o seu dia a dia e melhorar nossa comunicação.<br><br>
+Queremos diminuir as filas, garantir que você encontre os produtos que procura e tornar ainda mais prazerosa a sua visita à nossa Casa.<br><br>
+Vamos investir bastante em tecnologia, automação e inteligência artificial. Estamos muito animados com as possibilidades que essas ferramentas estão trazendo para o nosso negócio.<br><br>
+Queremos utilizá-las para reduzir desperdícios, sermos mais eficientes e competitivos e melhorarmos a experiência dos nossos clientes.<br><br>
+Continuaremos também expandindo nosso atacado no Espírito Santo e regiões próximas.<br><br>
+Enfim, 2027 será um ano de olhar muito para dentro de casa. De questionar nossas práticas, rever nossos processos, aprender coisas novas e fazer melhor aquilo que já fazemos. Nossa Casas Pedro, ao longo de tanto tempo, se mostra surpreendente e tradicional. Inovamos e crescemos sem perdermos a essência. Concorda?<br><br>
+E contamos muito com a sua ajuda nessa missão. Não deixe de nos contar tudo que gostar e, principalmente, aquilo que não gostar.<br><br>
+</div>
+
+
+</td></tr>
+	
+		<tr><td class="px" style="padding:20px 36px 8px;">
+ <div style="font:700 34px/1.2 'rafaella', sans-serif;color:#612c39; padding-top: 20px">E chegamos ao Natal!!</div>
+ <div style="font:17px/1.2 'source-sans-3-variable', sans-serif;color:#612c39;padding-top:10px; padding-bottom: 0px; text-align: justify;  letter-spacing: 0.1px;word-spacing: 1px;">Depois de um ano em que tanto se falou sobre nossas diferenças, não existe oportunidade melhor do que o Natal para lembrarmos de tudo aquilo que nos une.<br><br>
+Trabalhar com alimentos natalinos nos proporciona um privilégio muito especial nessa época do ano. De alguma forma, estamos presentes na mesa de milhares de famílias, em momentos de reencontro, de celebração e de carinho.<br><br>
+E talvez seja essa uma das coisas mais bonitas do nosso negócio.<br><br>
+Que nesse Natal possamos sentar à mesa com as pessoas que amamos. Que possamos discordar sem deixar de admirar. Conversar sem precisar convencer. Ouvir mais, rir mais e abraçar mais.<br><br>
+Que a gente nunca permita que nossas diferenças sejam maiores que o nosso afeto.</div><br><br>
+		
+<a> <img src="https://beefree-sellbie.s3.amazonaws.com/templates/images/Sellbie-384/261212_CasasPedro_T5_Carta/IMG-3.png" width="520px" alt="Comunidade Nutris da Casa" align-itens="center"  style="justify-content: center; vertical-align: top; padding-left: 0px; padding-bottom: 0px;"></a>
+			<div style="font:17px/1.2 'source-sans-3-variable', sans-serif;color:#612c39;padding-top:10px; text-align: justify; letter-spacing: 0.1px;word-spacing: 0.5px;">Por fim, muito obrigado por mais um ano de confiança, de amizade, de sugestões, de críticas e de carinho com essa empresa familiar que nasceu de uma pequena tenda de mercado a granel e que continua tendo os mesmos desejos de tantos anos atrás: atender muito bem para fazer amigos.<br><br>
+Temos muito trabalho pela frente e muita vontade de continuar merecendo um lugar na sua Casa.<br><br>
+Feliz Natal!! Comemorem muito com as pessoas que mais amam, porque não tem nada melhor do que isso!!<br><br>
+E que 2027 seja um ano de muita saúde, trabalho, união e esperança para todos nós.<br><br>
+Um grande abraço,
+<br><br></div>
+			
+			<a> <img src="https://beefree-sellbie.s3.amazonaws.com/templates/images/Sellbie-384/261212_CasasPedro_T5_Carta/Assinatura-Felipe.png" width="320px" alt="Comunidade Nutris da Casa" align-itens="left"  style="justify-content: center; vertical-align: top; padding-left: 0px; padding-bottom: 0px;"></a>
+			
+			<div style="font:21px/1.2 'source-sans-3-variable', sans-serif;color:#612c39;padding-top:0px; padding-bottom: 80px; text-align: left; letter-spacing: 0.1px;word-spacing: 1px;">Felipe Mussalem, o neto do Pedro.</div>
+	
+</td></tr>
+	
+</table> 
+	
+
+<!-- Baixe o app -->
+
+	<!-- midias sociais -->
+	<table align="center" cellpadding="0" cellspacing="0" role="presentation" width="600" bgcolor="#f6e2c8"
+		style="background-color:#f6e2c8; max-width: 600px;">
+		<tr>
+			<td align="center"
+				style="font-family: mislab-std, serif; font-weight: 700; font-style: normal; line-height: 16px; padding-top: 40px; padding-bottom: 20px; color:#4c0f17; letter-spacing: 0.5px;">
+				SIGA NOSSAS REDES SOCIAIS</td>
+		</tr>
+	</table>
+	
+	<table align="center" cellpadding="0" cellspacing="0" role="presentation" width="600" bgcolor="#f6e2c8"
+		style="background-color:#F6E2C8; min-width: 600px;">
+		<tr>
+			<td align="center" width="600" style="padding-bottom: 10px;">
+				<a href="https://api.whatsapp.com/send?phone=552138619040&text=Oi,%20Casas%20Pedro!%20Gostaria%20de%20receber%20as%20ofertas&utm_source=ecommerce&utm_medium=whatsapp&utm_campaign=2025-atendimento-compre_pelo_zap-ve-vendas-tod&utm_term=geral&utm_content=cta_compre_pelo_zap-venda_online" target="_blank" style="text-decoration: none;"> 
+                    <img src="https://beefree-sellbie.s3.amazonaws.com/templates/images/Sellbie-384/Header%20e%20Footer/whatsapp.png" width="30" alt="Whatsapp" style="border: 0; display: inline-block;padding-right: 5px;"> 
+                </a> 
+                <a href="https://www.instagram.com/casaspedrorj" target="_blank" style="text-decoration: none;"> 
+                    <img src="https://beefree-sellbie.s3.amazonaws.com/templates/images/Sellbie-384/Header%20e%20Footer/instagram.png" width="30" alt="Instagram" style="border: 0; display: inline-block; padding-right: 5px;">
+                </a>
+              
+                <a href="https://www.facebook.com/casaspedrorj" target="_blank" style="text-decoration: none;"> 
+                    <img src="https://beefree-sellbie.s3.amazonaws.com/templates/images/Sellbie-384/Header%20e%20Footer/facebook.png" width="30" alt="Facebook" style="border: 0; display: inline-block; padding-right: 5px;"> 
+                </a> 
+				<a href="https://www.tiktok.com/@casaspedro" target="_blank" style="text-decoration: none;"> 
+                    <img src="https://beefree-sellbie.s3.amazonaws.com/templates/images/Sellbie-384/Header%20e%20Footer/tiktok.png" width="30" alt="Tiktok" style="border: 0; display: inline-block; padding-right: 5px;"> 
+                </a> 
+				<a href="https://www.linkedin.com/company/casas-pedro/" target="_blank" style="text-decoration: none;"> 
+                    <img src="https://beefree-sellbie.s3.amazonaws.com/templates/images/Sellbie-384/Header%20e%20Footer/linkedin.png" width="30" alt="Linkedin" style="border: 0; display: inline-block; padding-right: 5px;"> 
+                </a> 
+				<a href="https://www.youtube.com/channel/UCdsaEypOXpGEkSpg0iW2x-g" target="_blank" style="text-decoration: none;"> 
+                    <img src="https://beefree-sellbie.s3.amazonaws.com/templates/images/Sellbie-384/Header%20e%20Footer/youtube.png" width="30" alt="Youtube" style="border: 0; display: inline-block; padding-right: 5px;"> 
+                </a> 
+				
+                
+			</td>
+		</tr>
+	</table>
+	<table align="center" bgcolor="#f9dbb4" cellpadding="0" cellspacing="0" role="information" width="600"
+		style="background-color:#f6e2c8">
+		<tr>
+			<td align="center" valign="middle" style="padding-top: 10px; padding-bottom: 10px; line-height: 16px; vertical-align: middle;"><a
+					style="font-family: source-sans-pro, sans-serif; font-weight: 200; font-size: 12px; color: #000000;"><strong>Casas Pedro | Desde 1932 - RJ | @casaspedrorj</strong></a>
+				
+			</td>
+		</tr>
+		<tr>
+			<td align="center" valign="middle" style="padding-bottom: 30px; line-height: 16px; vertical-align: middle;"><a
+					style="font-family: source-sans-pro, sans-serif; font-weight: 300; font-size: 12px; color: #4c0f17;"><span>*Entregas em até 1 dia útil após a confirmação de pagamento, <br>que pode demorar um prazo maior em caso de pagamento em boleto.</span></a> 
+		</td>
+		</tr>
+	</table>
+	
+<!--- TEXTO LEGAL -->
+	<table align="center" bgcolor="#FFFFF" cellpadding="0" cellspacing="0" role="information" width="600"
+		style="background-color: #fff;">
+		
+		<tr>
+			<td align="center" valign="middle" style="padding-left: 10px; padding-right: 10px; padding-top: 30px; padding-bottom: 40px; line-height: 16px; vertical-align: middle;"><a
+					style="color: #999999; font-family: source-sans-pro, sans-serif; font-weight: 300; font-size: 12px;">Para continuar recebendo nossos informativos e ficar por dentro dos lançamentos e promoções <br>adicione nosso e-mail ao seu catálogo de endereços e marque como remetente seguro. Caso haja <br>diferença de preço ou descrição do produto entre este e-mail e o do site, as condições do site <br>prevalecem. As datas, promoções anunciadas, cupons, política de frete, brindes e regras <br>podem sofrer alterações a qualquer momento sem aviso prévio. A Casas Pedro respeita <br>a sua privacidade. Para saber como lidamos com seus dados pessoais, veja a nossa <br>política de privacidade. Av. Olegário Maciel, 554 - Loja A - Barra da Tijuca, <br>CEP: 22621-200 | CNPJ: 13.594.751/0001-25 <br>
+				<br>
+			    © 2026 CASAS PEDRO. Todos os direitos reservados.</a>
+				
+			</td>
+		</tr>
+	</table>
+
+	
+
+<script>
+(function () {
+  var a = document.getElementById('cpAudio'), play = document.getElementById('cpPlay'),
+      barra = document.getElementById('cpBarra'), atual = document.getElementById('cpAtual'),
+      total = document.getElementById('cpTotal'), arrastando = false;
+  function fmt(s){ if(!isFinite(s)) return '0:00'; var m=Math.floor(s/60), x=Math.floor(s%60); return m+':'+(x<10?'0':'')+x; }
+  play.onclick = function(){ a.paused ? a.play() : a.pause(); };
+  a.addEventListener('play',  function(){ play.innerHTML='&#10074;&#10074;'; play.setAttribute('aria-label','Pausar'); });
+  a.addEventListener('pause', function(){ play.innerHTML='&#9654;'; play.setAttribute('aria-label','Tocar'); });
+  a.addEventListener('loadedmetadata', function(){ total.textContent = fmt(a.duration); });
+  a.addEventListener('timeupdate', function(){ if(arrastando||!a.duration) return; barra.value=a.currentTime/a.duration*100; atual.textContent=fmt(a.currentTime); });
+  barra.addEventListener('input', function(){ arrastando=true; if(a.duration) atual.textContent=fmt(a.duration*barra.value/100); });
+  barra.addEventListener('change', function(){ if(a.duration) a.currentTime=a.duration*barra.value/100; arrastando=false; });
+  document.getElementById('cpVoltar').onclick = function(){ a.currentTime=Math.max(0,a.currentTime-15); };
+  document.getElementById('cpAvancar').onclick = function(){ a.currentTime=Math.min(a.duration||0,a.currentTime+15); };
+  var vels = document.querySelectorAll('.cp-vel');
+  vels.forEach(function(b){ b.onclick=function(){ a.playbackRate=parseFloat(b.dataset.vel); vels.forEach(function(x){x.classList.remove('ativa');}); b.classList.add('ativa'); }; });
+})();
+</script>
+</html>
